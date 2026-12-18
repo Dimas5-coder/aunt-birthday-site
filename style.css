@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+    background-color: #F6F1E9;
+    color: #332D29;
+}
+.photo {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.photo1 {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.photo2 {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+.photo3 {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+.biography-block {
+    background-color: #fffcf7;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 600px;
+}
+
+
+
+
